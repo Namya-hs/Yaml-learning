@@ -1,0 +1,54 @@
+# string variables
+
+name : Namya
+location : "Bangalore"
+job : 'Software engineer'
+a: !!str this is a string
+
+# to store multiple lines of string
+
+bio : |
+Hey my name is Namya.
+I'm working at Incadea.
+
+# write a single line in multiple lines
+message: >
+this will
+all be 
+in one single line
+
+# integer
+number: 5453
+
+#float
+marks: 84.50
+
+#boolean
+boolValue: No # n, N , false , False, FALSE
+booleanValue: !!bool Yes
+
+#specify the type
+num:  !!int 0
+positiveNum: !!int 89
+negativeNum: !!int -56
+binaryNum: !!int 0b1101
+octalNum: !!int 06734
+hexaNum: !!int 0x654
+commaValues: !!int +10_000 #10,000
+exponential numbers: 6.023E56
+
+# floating point numbers
+marks: !!float 56.23
+infinite: !!float .inf
+not a num: .nan
+
+
+# null
+surName: !!null Null # null, NULL, ~
+~: this is a null key
+
+#dates and time
+date: 2024-09-24
+dateTime: 2024-09-24T02:59:43.1Z # !!timestamp
+date time: 2024-09-24 2:59:43.10
+india time: 2024-09-24 2:59:43.10 +5:30

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<School name="SomeSchool" principal="Someone">
+    <Students>
+        <Student>
+            <rno>56</rno>
+            <name>"Namya"</name>
+            <marks>90</marks>
+        </Student>
+    </Students>
+</School>

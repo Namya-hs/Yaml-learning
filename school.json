@@ -1,0 +1,15 @@
+{
+    "School": [
+        {
+        "name": "SomeSchool",
+        "principal": "Someone",
+        "students": [
+            {
+                "rno": 56,
+                "name": "Namya",
+                "marks": 90
+            }
+        ]
+        }
+    ]
+}

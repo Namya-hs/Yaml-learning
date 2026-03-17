@@ -1,0 +1,84 @@
+student: !!seq
+ - marks
+ - name
+ - roll_no
+
+cities: [bengaluru, mumbai, delhi]
+
+# some of the keys in the sequence will be empty ==> sparse seq
+parse seq:
+ - red
+ - blue
+ -
+ - green
+ - null
+
+
+ #nested sequence
+
+-
+ - mango
+ - apple
+ - grapes
+-
+ - tomato
+ - potato
+ - onion
+
+
+ # key: value pairs are called maps
+ !!map
+
+ # nested mappings: map within an map
+ name: Namya
+ details:
+  age: 23
+  loc: bangalore
+
+# same as 
+name: Namya
+details: { age: 23, loc: bangalore}
+
+#pairs: keys may have duplicate values
+# !!pairs
+
+pair example: !!pairs
+ - job: student
+ - job: employee
+
+ #same as
+ pair example: !!pairs [job: student, job: employee]
+# this will be an array of hashtables
+
+
+# !!set will allow you to have unique values
+fruits: !!set
+ ? Apple
+ ? Oranges
+ ? grapes
+
+ 
+# dictionary !!omap (value will be list/sequence)
+people: !!omap
+ - Namya:
+    name: Namya HS
+    age: 23
+
+ - Abc:
+    name: Abc
+    age: 56
+
+
+# reusing some properties using anchor tag
+likings: &likes
+ fav fruit: mango
+ dislikes: graapes
+
+ person1:
+  name: Namya
+  <<: *likes
+
+person2:
+ name: name1
+ <<: *likes
+ dislikes: berries  #to override the existing property
